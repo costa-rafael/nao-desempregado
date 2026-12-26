@@ -1,0 +1,215 @@
+{
+ "_nota": "<_nota>",
+ "versao": "<versao>",
+ "comum": {
+  "linha_disponibilidade": {
+   "texto": "<texto>",
+   "fonte": "<fonte>"
+  },
+  "linha_disponibilidade_turnos": {
+   "texto": "<texto>",
+   "fonte": "<fonte>"
+  },
+  "idiomas": {
+   "texto": "<texto>",
+   "fonte": "<fonte>"
+  },
+  "formacao_principal": {
+   "curso": "<curso>",
+   "escola": "<escola>",
+   "datas": "<datas>",
+   "fonte": "<fonte>"
+  },
+  "trabalhador_estudante": {
+   "texto": "<texto>",
+   "fonte": "<fonte>"
+  }
+ },
+ "experiencias": {
+  "exp_exemplo": {
+   "cabecalho": {
+    "cargo": "<cargo>",
+    "empresa": "<empresa>",
+    "datas": "<datas>",
+    "local": "<local>"
+   },
+   "bullets": [
+    {
+     "texto": "<texto>",
+     "fonte": "<fonte>",
+     "areas": [
+      "<areas>"
+     ]
+    }
+   ]
+  }
+ },
+ "lideranca": [
+  {
+   "titulo": "<titulo>",
+   "datas": "<datas>",
+   "texto": "<texto>",
+   "fonte": "<fonte>",
+   "areas": [
+    "<areas>"
+   ]
+  }
+ ],
+ "premios_projetos": [
+  {
+   "texto": "<texto>",
+   "fonte": "<fonte>",
+   "areas": [
+    "<areas>"
+   ]
+  }
+ ],
+ "areas": {
+  "turismo": {
+   "modelo": "<modelo>",
+   "subtitulos": [
+    "<subtitulos>"
+   ],
+   "perfis_modelo": [
+    "<perfis_modelo>"
+   ],
+   "ordem_secoes": [
+    "<ordem_secoes>"
+   ],
+   "ordem_experiencias": [
+    "<ordem_experiencias>"
+   ],
+   "competencias_sugeridas": [
+    {
+     "rotulo": "<rotulo>",
+     "fonte": "<fonte>"
+    }
+   ],
+   "extra_sugerido": [
+    "<extra_sugerido>"
+   ],
+   "palavras_chave_ats": {
+    "usar": [
+     "<usar>"
+    ],
+    "nao_usar_sem_confirmar": [
+     "<nao_usar_sem_confirmar>"
+    ]
+   },
+   "omitir": [
+    "<omitir>"
+   ],
+   "empresa_a_Empresa B": "<empresa_a_Empresa B>"
+  },
+  "retalho": {
+   "modelo": "<modelo>",
+   "subtitulos": [
+    "<subtitulos>"
+   ],
+   "perfis_modelo": [
+    "<perfis_modelo>"
+   ],
+   "ordem_secoes": [
+    "<ordem_secoes>"
+   ],
+   "ordem_experiencias": [
+    "<ordem_experiencias>"
+   ],
+   "competencias_sugeridas": [
+    {
+     "rotulo": "<rotulo>",
+     "fonte": "<fonte>"
+    }
+   ],
+   "extra_sugerido": [
+    "<extra_sugerido>"
+   ],
+   "palavras_chave_ats": {
+    "usar": [
+     "<usar>"
+    ],
+    "nao_usar_sem_confirmar": [
+     "<nao_usar_sem_confirmar>"
+    ]
+   },
+   "omitir": [
+    "<omitir>"
+   ],
+   "empresa_a_Empresa B": "<empresa_a_Empresa B>"
+  },
+  "eventos": {
+   "modelo": "<modelo>",
+   "subtitulos": [
+    "<subtitulos>"
+   ],
+   "perfis_modelo": [
+    "<perfis_modelo>"
+   ],
+   "ordem_secoes": [
+    "<ordem_secoes>"
+   ],
+   "ordem_experiencias": [
+    "<ordem_experiencias>"
+   ],
+   "competencias_sugeridas": [
+    {
+     "rotulo": "<rotulo>",
+     "texto": "<texto>",
+     "fonte": "<fonte>"
+    }
+   ],
+   "extra_sugerido": [
+    "<extra_sugerido>"
+   ],
+   "palavras_chave_ats": {
+    "usar": [
+     "<usar>"
+    ],
+    "nao_usar_sem_confirmar": [
+     "<nao_usar_sem_confirmar>"
+    ]
+   },
+   "omitir": [
+    "<omitir>"
+   ],
+   "empresa_a_Empresa B": "<empresa_a_Empresa B>"
+  },
+  "tech": {
+   "modelo": "<modelo>",
+   "subtitulos": [
+    "<subtitulos>"
+   ],
+   "perfis_modelo": [
+    "<perfis_modelo>"
+   ],
+   "ordem_secoes": [
+    "<ordem_secoes>"
+   ],
+   "ordem_experiencias": [
+    "<ordem_experiencias>"
+   ],
+   "competencias_sugeridas": [
+    {
+     "rotulo": "<rotulo>",
+     "fonte": "<fonte>"
+    }
+   ],
+   "extra_sugerido": [
+    "<extra_sugerido>"
+   ],
+   "mostrar_github": true,
+   "palavras_chave_ats": {
+    "usar": [
+     "<usar>"
+    ],
+    "nao_usar_sem_confirmar": [
+     "<nao_usar_sem_confirmar>"
+    ]
+   },
+   "omitir": [
+    "<omitir>"
+   ],
+   "empresa_a_Empresa B": "<empresa_a_Empresa B>"
+  }
+ }
+}

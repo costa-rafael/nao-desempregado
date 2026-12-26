@@ -1,0 +1,169 @@
+{
+  "nome": "Nome Apelido",
+  "contactos": {
+    "telefone": "900 000 000",
+    "email": "o.teu.email@example.com",
+    "local": "Sintra, Portugal",
+    "linkedin": "linkedin.com/in/exemplo",
+    "github": "github.com/exemplo",
+    "localidade": "Sintra, Portugal"
+  },
+  "disponibilidade": "Part-time, preferencialmente fins de semana.",
+  "experiencia": [
+    {
+      "id": "loja",
+      "cargo": "Operador de Loja",
+      "empresa": "Loja Exemplo",
+      "datas": "Jan 2025 – Jun 2025",
+      "local": "Presencial",
+      "tipo": "loja",
+      "factos": [
+        "Exemplo de tarefa realizada, com texto suficiente para ocupar uma linha inteira do CV gerado em PDF.",
+        "Segundo exemplo de tarefa, em contacto direto com clientes e em equipa com os colegas.",
+        "Terceiro exemplo de tarefa, com organização e cuidado pelo espaço de trabalho."
+      ]
+    },
+    {
+      "id": "eventos",
+      "cargo": "Assistente de Eventos",
+      "empresa": "Eventos Exemplo",
+      "datas": "Jul 2024 – Dez 2024",
+      "local": "Presencial",
+      "tipo": "eventos",
+      "factos": [
+        "Exemplo de tarefa realizada, com texto suficiente para ocupar uma linha inteira do CV gerado em PDF.",
+        "Segundo exemplo de tarefa, em contacto direto com clientes e em equipa com os colegas.",
+        "Terceiro exemplo de tarefa, com organização e cuidado pelo espaço de trabalho."
+      ]
+    },
+    {
+      "id": "cafe",
+      "cargo": "Empregado de Balcão",
+      "empresa": "Café Exemplo",
+      "datas": "Jan 2024 – Jun 2024",
+      "local": "Presencial",
+      "tipo": "cafe",
+      "factos": [
+        "Exemplo de tarefa realizada, com texto suficiente para ocupar uma linha inteira do CV gerado em PDF.",
+        "Segundo exemplo de tarefa, em contacto direto com clientes e em equipa com os colegas.",
+        "Terceiro exemplo de tarefa, com organização e cuidado pelo espaço de trabalho."
+      ]
+    },
+    {
+      "id": "tech",
+      "cargo": "Estagiário de Suporte",
+      "empresa": "Empresa Exemplo",
+      "datas": "Jun 2023 – Set 2023",
+      "local": "Presencial",
+      "tipo": "tech",
+      "factos": [
+        "Exemplo de tarefa realizada, com texto suficiente para ocupar uma linha inteira do CV gerado em PDF.",
+        "Segundo exemplo de tarefa, em contacto direto com clientes e em equipa com os colegas.",
+        "Terceiro exemplo de tarefa, com organização e cuidado pelo espaço de trabalho."
+      ]
+    },
+    {
+      "id": "admin",
+      "cargo": "Assistente Administrativo",
+      "empresa": "Escritório Exemplo",
+      "datas": "Jan 2023 – Mai 2023",
+      "local": "Presencial",
+      "tipo": "admin",
+      "factos": [
+        "Exemplo de tarefa realizada, com texto suficiente para ocupar uma linha inteira do CV gerado em PDF.",
+        "Segundo exemplo de tarefa, em contacto direto com clientes e em equipa com os colegas.",
+        "Terceiro exemplo de tarefa, com organização e cuidado pelo espaço de trabalho."
+      ]
+    }
+  ],
+  "formacao": [
+    {
+      "curso": "Licenciatura Exemplo",
+      "escola": "Escola Exemplo",
+      "datas": "Set 2024 – Presente",
+      "nota": ""
+    },
+    {
+      "curso": "Curso Complementar Exemplo",
+      "escola": "Escola Exemplo",
+      "datas": "2023",
+      "nota": ""
+    }
+  ],
+  "lideranca": [
+    {
+      "titulo": "Voluntário · Associação Exemplo 1",
+      "datas": "2024 – Presente",
+      "facto": "Exemplo de atividade associativa ou de voluntariado, descrita numa frase completa."
+    },
+    {
+      "titulo": "Voluntário · Associação Exemplo 2",
+      "datas": "2024 – Presente",
+      "facto": "Exemplo de atividade associativa ou de voluntariado, descrita numa frase completa."
+    },
+    {
+      "titulo": "Voluntário · Associação Exemplo 3",
+      "datas": "2024 – Presente",
+      "facto": "Exemplo de atividade associativa ou de voluntariado, descrita numa frase completa."
+    },
+    {
+      "titulo": "Voluntário · Associação Exemplo 4",
+      "datas": "2024 – Presente",
+      "facto": "Exemplo de atividade associativa ou de voluntariado, descrita numa frase completa."
+    },
+    {
+      "titulo": "Voluntário · Associação Exemplo 5",
+      "datas": "2024 – Presente",
+      "facto": "Exemplo de atividade associativa ou de voluntariado, descrita numa frase completa."
+    }
+  ],
+  "premios": [
+    "Exemplo de prémio ou distinção, 2025.",
+    "Exemplo de prémio ou distinção, 2025.",
+    "Exemplo de prémio ou distinção, 2025."
+  ],
+  "competencias": {
+    "atendimento": "Atendimento ao cliente, trabalho em equipa",
+    "loja": "Caixa e POS",
+    "informatica": "Microsoft Office",
+    "idiomas": "Português (nativo), Inglês (B2)",
+    "disponibilidade_cv": "Fins de semana e feriados",
+    "operacional": "Caixa e POS, organização de eventos",
+    "seguranca": "Noções de segurança informática e RGPD"
+  },
+  "pontos_fortes_por_area": {
+    "turismo": "Exemplo de resumo para a área: experiência, pontos fortes e disponibilidade.",
+    "retalho": "Exemplo de resumo para a área: experiência, pontos fortes e disponibilidade.",
+    "eventos": "Exemplo de resumo para a área: experiência, pontos fortes e disponibilidade.",
+    "tech": "Exemplo de resumo para a área: experiência, pontos fortes e disponibilidade."
+  },
+  "projetos": [
+    {
+      "id": "p1",
+      "titulo": "Projeto Exemplo 1",
+      "contexto": "Projeto académico",
+      "factos": [
+        "Exemplo de projeto, com uma frase sobre o que faz e as tecnologias usadas."
+      ],
+      "url": "github.com/exemplo/projeto"
+    },
+    {
+      "id": "p2",
+      "titulo": "Projeto Exemplo 2",
+      "contexto": "Projeto académico",
+      "factos": [
+        "Exemplo de projeto, com uma frase sobre o que faz e as tecnologias usadas."
+      ],
+      "url": "github.com/exemplo/projeto"
+    },
+    {
+      "id": "p3",
+      "titulo": "Projeto Exemplo 3",
+      "contexto": "Projeto académico",
+      "factos": [
+        "Exemplo de projeto, com uma frase sobre o que faz e as tecnologias usadas."
+      ],
+      "url": "github.com/exemplo/projeto"
+    }
+  ]
+}

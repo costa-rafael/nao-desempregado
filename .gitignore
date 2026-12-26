@@ -1,0 +1,30 @@
+# Dados pessoais: nunca vão para o Git
+motor/perfil.json
+motor/banco_frases.json
+motor/alvos*.json
+motor/cvs/
+cvs/
+cvs_anexo/
+Adaptados/
+db/
+out/
+*.pdf
+*.docx
+CV_*
+spec_*.json
+capturas/
+propostas/
+
+# Segredos
+.env*
+*.key
+*.pem
+credentials*
+token*
+
+# Ambiente
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

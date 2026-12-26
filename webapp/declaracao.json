@@ -1,0 +1,25 @@
+{
+  "db": {
+    "rules": [
+      {
+        "path": "",
+        "read": "owner",
+        "write": "owner"
+      }
+    ]
+  },
+  "mcp": {
+    "servers": [
+      {
+        "server": "Gmail",
+        "tools": [
+          "send_message"
+        ]
+      }
+    ]
+  },
+  "sample": {},
+  "ui": {
+    "claims": "all"
+  }
+}
